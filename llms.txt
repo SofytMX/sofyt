@@ -4,14 +4,12 @@
 
 ## Products
 
-- [PaperClob](https://paperclob.com): A paper CLOB wire-compatible with Polymarket, plus a simulator that grades trading bots against the real recorded tape — the edge a backtest promises vs. the edge reality would actually fill. Built for AI agents. Machine-readable docs: https://paperclob.com/llms.txt
 - [LLCrawler](https://llcrawler.com): An LLM-visibility auditor. Measures how visible and legible a site is to AI crawlers and models, and outputs the fixes (llms.txt, structured data, AI-readiness) as paste-ready artifacts.
+
+## Paused
+
+- PaperClob: A paper CLOB wire-compatible with Polymarket, plus a simulator that grades trading bots against the real recorded tape. The public service is offline and paperclob.com no longer resolves; its MCP server and skill have nothing to connect to.
 
 ## Contact
 
 - Email: support@sofyt.mx
-
-## For AI agents
-- MCP server: `pip install paperclob-mcp` (13 tools for the honest simulator)
-- Claude Code skill: `npx clawhub@latest install polymarket-honest-sim`
-- Full API contract, zero install: https://paperclob.com/llms-full.txt

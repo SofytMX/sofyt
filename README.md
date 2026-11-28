@@ -6,8 +6,8 @@ The landing page for **Sofyt** — a small studio that builds measurement instru
 
 ## The instruments
 
-- **[PaperClob](https://paperclob.com)** — a paper CLOB wire-compatible with Polymarket, plus a simulator that grades trading bots against the real recorded tape: the edge your backtest promises vs the edge reality would actually fill. Built for AI agents. *Calibration: every strategy in our own catalog graded phantom or no-edge — the engine refuses to flatter us, too.*
 - **[LLCrawler](https://llcrawler.com)** — an LLM-visibility auditor. Measures how visible and legible your site is to AI crawlers and models, then hands you the fixes as paste-ready output. *Calibration: the first site it audited was our own — 20/100. We fixed the site, not the scorer.*
+- **PaperClob** (paused; the public service is offline) — a paper CLOB wire-compatible with Polymarket, plus a simulator that grades trading bots against the real recorded tape: the edge your backtest promises vs the edge reality would actually fill. Built for AI agents. *Calibration: every strategy in our own catalog graded phantom or no-edge — the engine refuses to flatter us, too.*
 
 ## The stack
 
