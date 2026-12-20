@@ -1,3 +1,6 @@
+> **This repository has moved to [sofyt-studio/sofyt](https://github.com/sofyt-studio/sofyt).**
+> This copy is no longer updated.
+
 # sofyt.mx
 
 The landing page for **Sofyt** — a small studio that publishes what it builds: tools, instruments and the occasional game.
