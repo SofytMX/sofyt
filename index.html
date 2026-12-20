@@ -7,22 +7,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sofyt — instruments that tell you the truth</title>
-  <meta name="description" content="Sofyt is a small studio building instruments that tell you the truth: LLCrawler, an LLM-visibility auditor, and PaperClob, a Polymarket-compatible paper CLOB and bot simulator (paused).">
+  <title>Sofyt — a small studio that ships what it builds</title>
+  <meta name="description" content="Sofyt is a small studio that publishes what it builds: LLCrawler, an LLM-visibility auditor; LANslide, a six-player block battle in the browser; and PaperClob, a paper CLOB and bot simulator (paused).">
   <link rel="canonical" href="https://sofyt.mx/">
   <meta name="color-scheme" content="dark light">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Sofyt">
-  <meta property="og:title" content="Sofyt — instruments that tell you the truth">
-  <meta property="og:description" content="A small studio building measurement tools for engineers who would rather be correct than encouraged. LLCrawler is live; PaperClob is paused.">
+  <meta property="og:title" content="Sofyt — a small studio that ships what it builds">
+  <meta property="og:description" content="Tools, instruments and the occasional game, published as we go and described honestly. LLCrawler is live, LANslide is playable, PaperClob is paused.">
   <meta property="og:url" content="https://sofyt.mx/">
   <meta property="og:image" content="https://sofyt.mx/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Sofyt — instruments that tell you the truth">
-  <meta name="twitter:description" content="A small studio building measurement tools for engineers who would rather be correct than encouraged.">
+  <meta name="twitter:title" content="Sofyt — a small studio that ships what it builds">
+  <meta name="twitter:description" content="Tools, instruments and the occasional game, published as we go and described honestly.">
   <meta name="twitter:image" content="https://sofyt.mx/og.png">
 
   <script type="application/ld+json">
@@ -32,7 +32,7 @@
     "name": "Sofyt",
     "url": "https://sofyt.mx/",
     "email": "support@sofyt.mx",
-    "description": "A small software studio building measurement instruments: LLCrawler, an LLM-visibility auditor, and PaperClob, a Polymarket-compatible paper CLOB and trading-bot simulator (paused)."
+    "description": "A small software studio that publishes what it builds: LLCrawler, an LLM-visibility auditor; LANslide, a six-player block battle played in the browser; and PaperClob, a Polymarket-compatible paper CLOB and trading-bot simulator (paused)."
   }
   </script>
 
@@ -198,6 +198,14 @@
       color: var(--faint);
       border-color: var(--line);
     }
+    .tags { display: flex; align-items: center; gap: 0.75rem; white-space: nowrap; }
+    .kind {
+      font-family: var(--mono);
+      font-size: 0.6875rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--faint);
+    }
 
     .instrument .what {
       margin-top: 0.9rem;
@@ -272,6 +280,7 @@
       .hero { padding: 4.5rem 0 4rem; }
       .instrument { padding: 1.5rem 1.35rem 1.4rem; }
       .instrument .top { flex-direction: column; gap: 0.6rem; }
+      .tags { flex-direction: row-reverse; justify-content: flex-end; }
       .header-note { display: none; }
     }
   </style>
@@ -286,19 +295,54 @@
 
     <main>
       <section class="hero">
-        <h1>Instruments that tell you <em>the truth.</em></h1>
-        <p>Sofyt is a small studio. We build measurement tools for engineers
-        who would rather be correct than encouraged — and everything we ship
-        is calibrated on ourselves first.</p>
+        <h1>We build small things and <em>ship them.</em></h1>
+        <p>Sofyt is a small studio. Tools, instruments and the occasional
+        game, published as we go. Each one comes with what it does and what
+        we found out making it, including the parts that did not work.</p>
       </section>
 
-      <section aria-labelledby="instruments-label">
-        <h2 class="section-label" id="instruments-label">Instruments</h2>
+      <section aria-labelledby="work-label">
+        <h2 class="section-label" id="work-label">Shipped</h2>
+
+        <article class="instrument">
+          <div class="top">
+            <h3><a href="https://llcrawler.com">LLCrawler</a></h3>
+            <span class="tags"><span class="kind">instrument</span><span class="status">live</span></span>
+          </div>
+          <p class="what">An LLM-visibility auditor. It measures how visible
+          and legible your site is to AI crawlers and models, then hands you
+          the fixes — llms.txt, structured data, AI-readiness — as paste-ready
+          output.</p>
+          <div class="calibration">
+            <span class="label">calibration</span>
+            <p>The first site it audited was our own: 20/100.
+            We fixed the site, not the scorer.</p>
+          </div>
+          <a class="visit" href="https://llcrawler.com">llcrawler.com&nbsp;&rarr;</a>
+        </article>
+
+        <article class="instrument">
+          <div class="top">
+            <h3><a href="https://lanslide.sofyt.mx">LANslide</a></h3>
+            <span class="tags"><span class="kind">game</span><span class="status">playable</span></span>
+          </div>
+          <p class="what">A block battle for up to six people, in the browser.
+          Clear rows, bank the items hidden in them, and fire them at your
+          friends: fog, swaps, rubble. One link and nobody installs anything.
+          Spanish and English, with bots for when the friends are late.</p>
+          <div class="calibration">
+            <span class="label">field note</span>
+            <p>The first play-tester reported a bug: the piece would not
+            rotate. It was an item working as designed. We fixed the game,
+            not the player.</p>
+          </div>
+          <a class="visit" href="https://lanslide.sofyt.mx">lanslide.sofyt.mx&nbsp;&rarr;</a>
+        </article>
 
         <article class="instrument">
           <div class="top">
             <h3>PaperClob</h3>
-            <span class="status lab">paused</span>
+            <span class="tags"><span class="kind">instrument</span><span class="status lab">paused</span></span>
           </div>
           <p class="what">A paper CLOB wire-compatible with Polymarket, and a
           simulator that grades trading bots against the real recorded tape:
@@ -313,30 +357,13 @@
           paperclob.com no longer resolves.</p>
         </article>
 
-        <article class="instrument">
-          <div class="top">
-            <h3><a href="https://llcrawler.com">LLCrawler</a></h3>
-            <span class="status">live</span>
-          </div>
-          <p class="what">An LLM-visibility auditor. It measures how visible
-          and legible your site is to AI crawlers and models, then hands you
-          the fixes — llms.txt, structured data, AI-readiness — as paste-ready
-          output.</p>
-          <div class="calibration">
-            <span class="label">calibration</span>
-            <p>The first site it audited was our own: 20/100.
-            We fixed the site, not the scorer.</p>
-          </div>
-          <a class="visit" href="https://llcrawler.com">llcrawler.com&nbsp;&rarr;</a>
-        </article>
-
         <article class="instrument lab">
           <div class="top">
-            <h3>Next instrument</h3>
-            <span class="status lab">in the lab</span>
+            <h3>Next</h3>
+            <span class="status lab">on the bench</span>
           </div>
-          <p class="what">Undisclosed until it survives its own measurement.
-          Same policy as the others: the number is the number.</p>
+          <p class="what">Whatever we are building now. It shows up here when
+          someone other than us can use it.</p>
         </article>
       </section>
     </main>

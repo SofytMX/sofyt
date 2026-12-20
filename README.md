@@ -1,12 +1,13 @@
 # sofyt.mx
 
-The landing page for **Sofyt** — a small studio that builds measurement instruments for engineers who would rather be correct than encouraged.
+The landing page for **Sofyt** — a small studio that publishes what it builds: tools, instruments and the occasional game.
 
 **Live at [sofyt.mx](https://sofyt.mx)**
 
-## The instruments
+## What is on it
 
 - **[LLCrawler](https://llcrawler.com)** — an LLM-visibility auditor. Measures how visible and legible your site is to AI crawlers and models, then hands you the fixes as paste-ready output. *Calibration: the first site it audited was our own — 20/100. We fixed the site, not the scorer.*
+- **[LANslide](https://lanslide.sofyt.mx)** — a block battle for up to six people, in the browser. Clear rows, bank the items hidden in them, fire them at your friends. Spanish and English, with bots. *Field note: the first play-tester reported a bug that was an item working as designed. We fixed the game, not the player.*
 - **PaperClob** (paused; the public service is offline) — a paper CLOB wire-compatible with Polymarket, plus a simulator that grades trading bots against the real recorded tape: the edge your backtest promises vs the edge reality would actually fill. Built for AI agents. *Calibration: every strategy in our own catalog graded phantom or no-edge — the engine refuses to flatter us, too.*
 
 ## The stack

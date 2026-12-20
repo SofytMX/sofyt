@@ -1,10 +1,11 @@
 # Sofyt
 
-> Sofyt is a small software studio building measurement instruments for engineers, quants, and AI agents. The house rule: the tools tell you the truth, calibrated on ourselves first.
+> Sofyt is a small software studio that publishes what it builds: tools, measurement instruments and the occasional game. The house rule: each one is described honestly, including what did not work.
 
-## Products
+## Shipped
 
 - [LLCrawler](https://llcrawler.com): An LLM-visibility auditor. Measures how visible and legible a site is to AI crawlers and models, and outputs the fixes (llms.txt, structured data, AI-readiness) as paste-ready artifacts.
+- [LANslide](https://lanslide.sofyt.mx): A block-stacking battle game for up to six players, played in the browser with nothing to install. Players clear rows, collect items and use them on each other. Spanish and English, with bot opponents.
 
 ## Paused
 
